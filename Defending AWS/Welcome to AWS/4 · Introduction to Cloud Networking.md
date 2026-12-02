@@ -95,7 +95,7 @@ curl -s http://xx.xx.xxx.xx
 
 |Day<br><br><br> |Cap.<br>Score<br><br>|Room Name<br><br><br>|Rooms<br><br><br>|Points<br><br><br>|Badges<br><br><br>|Global<br>AT<br><br>|Global<br>M<br><br>|Brazil<br>AT<br><br>|Brazil<br>M<br><br>|Followers<br><br><br>|
 |---------------:|--------------------:|:-------------------|--------------------:|-----------------:|-----------------:|-------------------:|------------------------:|-------------------:|------------------------:|-----------------------:|
-|2<br><br>       |107<br><br>          |🔗 Introduction to Cloud Computing<br>  | 1,370<br><br>| 211,146<br><br>| 107<br><br>| 13ʳᵈ<br><br>|6%<br><br>| 1ˢᵗ<br><br>| 32ⁿᵈ<br><br>|2,034<br><br>|
+|2<br><br>       |107<br><br>          |🔗 Introduction to Cloud Networking<br><br> | 1,370<br><br>| 211,146<br><br>| 107<br><br>| 13ʳᵈ<br><br>|6%<br><br>| 1ˢᵗ<br><br>| 32ⁿᵈ<br><br>|2,034<br><br>|
 |2<br><br>       |107<br><br>          |🚩 CryptoCabana<br><br>                 | 1,369<br><br>| 211,082<br><br>| 107<br><br>| 13ʳᵈ<br><br>|6%<br><br>| 1ˢᵗ<br><br>| 27ᵗʰ<br><br>|2,031<br><br>|
 |2<br><br>       |107<br><br>          |🔗 Key Under the Mat<br><br>            | 1,368<br><br>| 210,899<br><br>| 107<br><br>| 13ʳᵈ<br><br>|100%<br><br>| 1ˢᵗ<br><br>| 142ⁿᵈ<br><br>|2,031<br><br>|
 |2<br><br>       |107<br><br>          |🔗 Introduction to IAM<br><br>          | 1,367<br><br>| 210,822<br><br>| 107<br><br>| 13ʳᵈ<br><br>|100%<br><br>| 1ˢᵗ<br><br>| 200ᵗʰ<br><br>|2,031<br><br>|
