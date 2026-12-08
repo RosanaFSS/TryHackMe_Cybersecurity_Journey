@@ -1,4 +1,4 @@
-<h1 align="left">Advent of Cyber 2026: The Uninvited Guest</h1>
+<h1 align="left">Advent of Cyber 2026: Who's Home?</h1>
 <p align="left">
   <img src="https://img.shields.io/static/v1?label=Category&message=AoC2026&color=24292e&style=flat-square&v=1" /> &nbsp;
   <img src="https://img.shields.io/badge/Platform-TryHackMe-24292e?style=flat-square" /> &nbsp;
@@ -59,7 +59,7 @@
 |---------------:|--------------------:|:-------------------|--------------------:|-----------------:|-----------------:|-------------------:|------------------------:|-------------------:|------------------------:|-----------------------:|
 |2<br><br>       |107<br><br>          |🔗 Setting the Scene<br><br> |<br><br>| <br><br>| <br><br>| <br><br>|<br><br>| <br><br>| <br><br>|<br><br>|
 |2<br><br>       |107<br><br>          |🔗 Keys to the Workshop<br><br> |<br><br>| <br><br>| <br><br>| <br><br>|<br><br>| <br><br>| <br><br>|<br><br>|
-|2<br><br>       |107<br><br>          |🔗 The Uninvited Guest<br><br>  | 1,364<br><br>| 210,566<br><br>| 107<br><br>| 13rd<br><br>|100%<br><br>| 1ˢᵗ<br><br>| 271ˢᵗ<br><br>|2,027<br><br>|
+|2<br><br>       |107<br><br>          |🔗Who's Home?<br><br>  | 1,364<br><br>| 210,566<br><br>| 107<br><br>| 13rd<br><br>|100%<br><br>| 1ˢᵗ<br><br>| 271ˢᵗ<br><br>|2,027<br><br>|
 
 </h6></div><br>
 
